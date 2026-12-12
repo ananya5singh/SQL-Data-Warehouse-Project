@@ -28,6 +28,6 @@ Develop SQL-based analytics to deliver detailed insights into:
 - **Product Performance**
 - **Sales Trends**
 ---
-##About Me
+###About Me
 Hi I'm **Ananya Singh** BTech 2026 graduate in Information Technology 
 **Currently:** Building hands-on projects in data warehousing and looking for entry-level opportunities in data engineering and analytics.
